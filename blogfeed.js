@@ -1,7 +1,7 @@
 // blogfeed.js – JOOARIS Blog Auto Loader
 document.addEventListener("DOMContentLoaded", function() {
   const blogFeed = document.getElementById('blog-feed');
-  const blogURL = "https://YOURBLOGNAME.blogspot.com/feeds/posts/default?alt=json"; // <-- thay YOURBLOGNAME
+  const blogURL = "https://www.jooaris.com/2025/10/bi-quyet-giu-khach-tron-oi-cho-shop.html/feeds/posts/default?alt=json"; // <-- thay YOURBLOGNAME
   const maxPosts = 6;
 
   fetch(blogURL)
@@ -39,3 +39,4 @@ document.addEventListener("DOMContentLoaded", function() {
       blogFeed.innerHTML = "<p style='color:#bbb;'>Không thể tải bài viết. Hãy kiểm tra lại link feed.</p>";
     });
 });
+
